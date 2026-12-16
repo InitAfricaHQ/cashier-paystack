@@ -24,7 +24,6 @@ class Paystack
 
         $response = Http::withToken($secretKey)
             ->timeout(20)
-            ->withoutVerifying()
             ->accept('application/json')
             ->contentType('application/json')
             ->baseUrl('https://api.paystack.co')
